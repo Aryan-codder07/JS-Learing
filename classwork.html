@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Form Validation </title>
+</head>
+<body>
+    <h2>Javascript form validation</h2>
+    <form onsubmit="return validateform()">
+        <label for="username">Username</label><br>
+        <input type="text"  id="username"><br><br>
+        <label for="email">Email :</label><br>
+        <input type="text" id="email"><br><br>
+        <label for="password">Password</label><br>
+        <input type="password" id="password"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <script>
+        function validateform(){
+            const username = document.getElementById("username").value;
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+            const emailpattern = /^[^]+@[^]+\[a-z]{2,3}$/;
+
+            if(username === ""){
+                alert("username is required .");
+                return false;
+            }
+
+            if(!email.match(emailpattern)){
+                alert("please enter a valid email address .");
+                return false;
+            }
+
+            if(password.length <6){
+                alert("password must be at least 6 characters .");
+                return false;
+            }
+
+            alert("form submittes successfully! ");
+            return true;
+        }
+    </script>
+</body>
+</html>

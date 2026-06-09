@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling with javascript</title>
+    <style>
+        .highlight{
+            background-color: yellow;
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2>Styling Elements with javascript</h2>
+    <p id="mytext">This is a paragraph to be styled dynamically</p>
+    <button onclick="changeInlinestyle()">Change Inline Style</button>
+    <button onclick="togglehighlight()">Toggle CSS class</button>
+    
+<script>
+    function changeInlinestyle(){
+        const element = document.getElementById("mytext");
+        element.style.color = "blue";
+        element.style.fontSize = "20px";
+        element.style.backgroundColor = "#f0f0f0"
+
+    }
+
+    function togglehighlight(){
+        document.getElementById("mytext").classList.toggle("highlight");
+    }
+</script>
+</body>
+</html>

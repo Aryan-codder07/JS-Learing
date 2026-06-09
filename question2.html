@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Timers</title>
+</head>
+<body>
+    <h2>settimeout and setinterval Example</h2>
+    <p id="msg">Waiting for timer</p>
+    <button onclick="startTimeout()"> Start Timeout(2sec)</button>
+    <hr>
+    <p id="clock">0</p>
+    <button onclick="startclock()">start interval </button>
+    <button onclick="stopclock()">Stop clock</button>
+    <script>
+        function startTimeout(){
+            setTimeout(function(){
+                document.getElementById("msg").innerText = "this appeared after 2 seconds ";},2000);}
+            
+        let count = 0;
+        let timer ;
+
+        function startclock(){
+            timer = setinterval(function(){
+                count++;
+                document.getElementById("clock").innerText = count;},1000);
+            }
+        
+        function stopclock(){
+            clearinterval(timer);
+        }    
+    </script>
+</body>
+</html>
