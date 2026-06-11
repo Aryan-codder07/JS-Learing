@@ -1,0 +1,55 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Job Application</title> 
+        <style> 
+        body{ 
+            font-family:Arial; 
+            padding:20px; 
+            } 
+        input{ 
+            width:280px; 
+            padding:8px; 
+            margin:5px; 
+            } 
+        </style> 
+    </head> 
+            <body> 
+                <h2>Job Application Form</h2> 
+                <form onsubmit="return validateJobForm()"> Full Name:<br> 
+                <input type="text" id="fullname"><br> Email:<br> 
+                <input type="text" id="email"><br> Mobile Number:<br> 
+                <input type="text" id="mobile"><br> Resume:<br> 
+                <input type="file" id="resume"><br><br> 
+                <input type="submit" value="Apply"> 
+                </form> 
+                <script> 
+                        function validateJobForm() { 
+                            let fullname=document.getElementById("fullname").value; 
+                            let email=document.getElementById("email").value; 
+                            let mobile=document.getElementById("mobile").value; 
+                            let resume=document.getElementById("resume").value; 
+                            let emailPattern=/^[^ ]+@[^ ]+\.[a-z]{2,3}$/; 
+                            let mobilePattern=/^[0-9]{10}$/; 
+                            if(fullname=="") { 
+                                alert("Enter Full Name"); 
+                                return false; 
+                                } 
+                            if(!email.match(emailPattern)) { 
+                                alert("Enter Valid Email"); 
+                                return false; 
+                                }
+                            if(!mobile.match(mobilePattern)) { 
+                                alert("Enter Valid Mobile Number"); 
+                                return false; 
+                                }
+                            if(resume=="") { 
+                                alert("Please Upload Resume"); 
+                                return false; 
+                                } 
+                            alert("Application Submitted Successfully");
+                            return true; 
+                            } 
+                </script> 
+            </body> 
+</html> 

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+    <title>Traffic Light</title> 
+    <style>  
+    #light{ 
+        width:120px; 
+        height:120px; 
+        border-radius:50%; 
+        background:gray; 
+        border:2px solid black; 
+    }
+    </style> 
+</head> 
+    <body> 
+        <h2>Traffic Light Simulation</h2> 
+        <div id="light"></div> <br> 
+        <button onclick="redLight()">Red</button> 
+        <button onclick="yellowLight()">Yellow</button> 
+        <button onclick="greenLight()">Green</button> 
+        <script> 
+                function redLight() { 
+                    document.getElementById("light") .style.backgroundColor="red"; 
+                    } 
+                function yellowLight() { 
+                    document.getElementById("light") .style.backgroundColor="yellow";
+                    } 
+                function greenLight() { 
+                    document.getElementById("light") .style.backgroundColor="green";
+                    }
+        </script> 
+    </body> 
+</html>

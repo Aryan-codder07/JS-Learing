@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Dark Mode Example</title> 
+        <style> 
+        .darkMode{
+            background:black; 
+            color:white; 
+            } 
+        </style> 
+    </head> 
+    <body id="page"> 
+        <h2>Dark Mode Example</h2> 
+        <button onclick="toggleTheme()"> Toggle Theme </button> 
+        <script> 
+            function toggleTheme() { 
+                document.getElementById("page") .classList.toggle("darkMode"); 
+                }
+        </script>
+    </body> 
+</html> 

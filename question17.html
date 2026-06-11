@@ -1,0 +1,28 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Stopwatch</title> 
+    </head> 
+        <body> 
+            <h2>Stopwatch</h2> 
+            <h1 id="time">0</h1> 
+            <button onclick="startWatch()">Start</button> 
+            <button onclick="stopWatch()">Stop</button> 
+            <button onclick="resetWatch()">Reset</button> 
+            <script>
+                let sec=0;
+                let timer; 
+                function startWatch() { 
+                    timer=setInterval(function() { sec++; 
+                    document.getElementById("time") .innerHTML=sec; },1000);
+                     } 
+                function stopWatch() {
+                     clearInterval(timer); } 
+                function resetWatch() { 
+                    clearInterval(timer);
+                    sec=0;
+                    document.getElementById("time") .innerHTML=sec;
+                     }
+            </script>
+        </body> 
+</html> 

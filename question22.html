@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+    <html> 
+        <head>
+             <title>Box Styling Example</title>
+             <style>
+             #box{ 
+                width:100px; 
+                height:100px; 
+                background:red; 
+            }
+             </style> 
+        </head> 
+            <body> 
+                <h2>Box Styling Example</h2> 
+                <div id="box"></div> <br> 
+                <button onclick="changeBox()"> Change Box </button> 
+                <script> 
+                    function changeBox() { 
+                        let box=document.getElementById("box");  
+                        box.style.backgroundColor="green";
+                        box.style.width="200px"; 
+                        box.style.height="200px"; 
+                        box.style.borderRadius="20px"; 
+                    }
+                </script> 
+            </body> 
+</html>   

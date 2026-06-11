@@ -1,0 +1,38 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Login Form</title> 
+        <style> 
+        body{ 
+            font-family:Arial; 
+            padding:20px; }
+        input{ 
+            width:250px; 
+            padding:8px; 
+            margin:5px; 
+            } 
+        </style> 
+    </head> 
+        <body> 
+            <h2>Login Form</h2> 
+            <form onsubmit="return loginCheck()"> Username:<br> 
+            <input type="text" id="username"><br> Password:<br> 
+            <input type="password" id="password"><br><br> 
+            <input type="submit" value="Login"> 
+            </form> 
+                <script> 
+                function loginCheck() {
+                     let user=document.getElementById("username").value; 
+                     let pass=document.getElementById("password").value; 
+                     if(user=="") {
+                         alert("Enter Username"); 
+                         return false;
+                     }
+                     if(pass.length<8) { 
+                        alert("Password must contain at least 8 characters"); 
+                        return false; } 
+                        alert("Login Successful");
+                        return true; } 
+                </script> 
+        </body> 
+</html> 

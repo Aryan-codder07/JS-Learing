@@ -1,0 +1,24 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Animated Button</title> 
+        <style> 
+        button{ 
+            padding:10px; 
+            } 
+        </style> 
+    </head> 
+    <body> 
+        <h2>Animated Button Styling</h2> 
+        <button id="btn" onclick="changeButton()"> Click Me </button> 
+        <script> 
+            function changeButton() { 
+                let btn=document.getElementById("btn"); 
+                btn.style.backgroundColor="orange"; 
+                btn.style.color="white"; 
+                btn.style.fontSize="20px"; 
+                btn.style.borderRadius="20px"; 
+                } 
+        </script> 
+    </body> 
+</html> 

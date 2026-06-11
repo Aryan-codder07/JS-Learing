@@ -1,0 +1,48 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Contact Form</title> 
+        <style> 
+        body{ 
+            font-family:Arial; 
+            padding:20px; 
+            } 
+        input,textarea{ 
+            width:300px; 
+            padding:8px; 
+            margin:5px; 
+            } 
+        </style> 
+    </head> 
+        <body> 
+            <h2>Contact Form</h2> 
+            <form onsubmit="return validateContact()"> Name:<br> 
+            <input type="text" id="name"><br> Phone:<br> 
+            <input type="text" id="phone"><br> Message:<br> 
+            <textarea id="message"></textarea><br><br> 
+            <input type="submit" value="Send">
+            </form>
+            <script> 
+                function validateContact() { 
+                    let name=document.getElementById("name").value; 
+                    let phone=document.getElementById("phone").value; 
+                    let message=document.getElementById("message").value; 
+                    let phonePattern=/^[0-9]{10}$/; 
+                    if(name=="") { 
+                        alert("Enter Name");
+                        return false; 
+                        } 
+                    if(!phone.match(phonePattern)) { 
+                        alert("Enter valid 10 digit phone number"); 
+                        return false; 
+                        } 
+                    if(message=="") { 
+                        alert("Enter Message"); 
+                        return false; 
+                        } 
+                    alert("Message Sent Successfully"); 
+                    return true; 
+                    } 
+            </script> 
+        </body>
+</html>   

@@ -1,0 +1,16 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Digital Clock</title> 
+    </head> 
+        <body> 
+            <h2>Digital Clock</h2> 
+            <h1 id="clock"></h1> 
+            <script> 
+            setInterval(function() { 
+                let now=new Date(); 
+                document.getElementById("clock").innerHTML= now.toLocaleTimeString(); 
+                },1000); 
+            </script>  
+        </body> 
+</html> 

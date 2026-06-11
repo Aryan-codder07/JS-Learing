@@ -1,0 +1,29 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Profile Card</title> 
+        <style> 
+        .card{ 
+            width:250px; 
+            padding:20px; 
+            border:1px solid black; 
+            } 
+        .dark{ 
+            background:black; 
+            color:white; 
+            } 
+        </style> 
+    </head>
+    <body> 
+        <div id="card" class="card"> 
+            <h3>Aryan saini</h3> 
+            <p>B.Tech CSE Student</p> 
+        </div> 
+        <br> 
+        <button onclick="changeTheme()"> Change Theme </button> 
+        <script> 
+            function changeTheme() { 
+                document.getElementById("card") .classList.toggle("dark"); } 
+        </script> 
+    </body> 
+</html> 

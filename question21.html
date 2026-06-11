@@ -1,0 +1,23 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Highlight Example</title> 
+        <style> 
+        .highlight{ 
+            background:yellow; 
+            color:red; 
+            font-weight:bold; 
+            } 
+        </style> 
+    </head> 
+        <body> 
+            <h2>Highlight Text Example</h2> 
+            <p id="message"> JavaScript can dynamically style HTML elements. </p> 
+            <button onclick="highlightText()">Toggle Highlight </button> 
+                <script> 
+                    function highlightText() { 
+                        document.getElementById("message") .classList.toggle("highlight"); 
+                        } 
+                </script> 
+        </body> 
+</html>

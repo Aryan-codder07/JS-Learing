@@ -1,0 +1,48 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Student Registration</title> 
+        <style> 
+        body{ 
+            font-family:Arial; 
+            padding:20px; 
+            } 
+        input{ 
+            width:250px; 
+            padding:8px; 
+            margin:5px 0; 
+            } 
+        button{ 
+            padding:10px;
+             } 
+        </style> 
+    </head> 
+    <body> 
+        <h2>Student Registration Form</h2> 
+        <form onsubmit="return validateForm()"> Name:<br> 
+        <input type="text" id="name"><br> Email:<br> 
+        <input type="text" id="email"><br> Age:<br> 
+        <input type="number" id="age"><br><br> 
+        <button type="submit">Register</button> 
+    </form>
+     <script> 
+     function validateForm() { 
+        let name=document.getElementById("name").value;
+        let email=document.getElementById("email").value; 
+        let age=document.getElementById("age").value; 
+        let emailPattern=/^[^ ]+@[^ ]+\.[a-z]{2,3}$/; 
+        if(name=="") { 
+            alert("Name is required");
+            return false; } 
+        if(!email.match(emailPattern)) { 
+            alert("Enter valid email");
+             return false; } 
+        if(age<18 || age>30) { 
+            alert("Age must be between 18 and 30"); 
+            return false; } 
+            alert("Registration Successful"); 
+            return true;
+             } 
+     </script>
+ </body> 
+</html>

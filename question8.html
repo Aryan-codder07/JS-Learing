@@ -1,0 +1,18 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Delayed Message</title> 
+    </head> 
+    <body>  
+        <h2>Welcome Message</h2>  
+        <p id="msg">Waiting...</p>  
+        <button onclick="showMessage()">Start</button> 
+        <script> 
+                function showMessage() { 
+                    setTimeout(function() { 
+                        document.getElementById("msg").innerHTML = "Welcome to JavaScript!"; 
+                        },3000); 
+                        } 
+        </script> 
+    </body> 
+</html> 

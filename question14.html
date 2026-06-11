@@ -1,0 +1,20 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Typing Effect</title> 
+    </head> 
+        <body> 
+            <h2>Typing Effect</h2> 
+            <p id="text"></p> 
+                <script> 
+                let message="Welcome to JavaScript!"; 
+                let index=0; 
+                let typing=setInterval(function() {
+                    document.getElementById("text").innerHTML += message[index]; 
+                    index++; 
+                    if(index==message.length) {
+                         clearInterval(typing); }
+                          },200); 
+                </script> 
+        </body> 
+</html> 

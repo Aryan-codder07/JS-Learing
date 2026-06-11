@@ -1,0 +1,28 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Traffic Light</title> 
+        <style> 
+        #light{ 
+            width:150px; 
+            height:150px; 
+            border-radius:50%; 
+            background:gray; 
+            } 
+        </style> 
+    </head> 
+        <body> 
+            <h2>Traffic Light Timer</h2> 
+            <div id="light"></div> 
+            <script> 
+            let colors=["red","yellow","green"]; 
+            let i=0; 
+            setInterval(function() { 
+                document.getElementById("light") .style.backgroundColor=colors[i]; 
+                i++; 
+                if(i==3) { 
+                    i=0; 
+                    } },2000);
+            </script> 
+        </body> 
+</html> 

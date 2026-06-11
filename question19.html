@@ -1,0 +1,20 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Show Hide Example</title> 
+    </head>
+    <body> 
+        <h2>Show and Hide Paragraph</h2> 
+        <p id="para"> This paragraph can be hidden and shown. </p> 
+        <button onclick="hideText()">Hide</button> 
+        <button onclick="showText()">Show</button> 
+        <script> 
+        function hideText() { 
+            document.getElementById("para").style.display="none"; 
+            } 
+        function showText() { 
+            document.getElementById("para").style.display="block"; 
+            }
+        </script> 
+    </body> 
+</html> 

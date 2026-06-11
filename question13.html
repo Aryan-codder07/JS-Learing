@@ -1,0 +1,19 @@
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Countdown</title> 
+    </head> 
+    <body> 
+        <h2>Countdown Timer</h2> 
+        <h1 id="timer">10</h1> 
+        <script> 
+            let num=10; 
+            let timer=setInterval(function() {
+                 document.getElementById("timer").innerHTML=num; 
+                 num--; 
+                 if(num<0) { 
+                     clearInterval(timer); } 
+                     },1000); 
+        </script> 
+    </body> 
+</html> 
